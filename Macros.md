@@ -64,6 +64,9 @@ This macro works like DAT, but emplace a null character (a '0') at the end of th
 ## reserve
 This is an alias of FILL with 0s as value
 
+## ret
+This is an alias to ``` SET PC, POP```
+
 ## FLAG
 Pass/enables flags to DASM : 
 * IGNORELABELCASE -> DASM would ignore case on lables/symbols
@@ -71,5 +74,7 @@ Pass/enables flags to DASM :
 * STRICTDEFINECOMMAS -> ???
 
 ## MACRO
+Syntax : ``` .MACRO symbol = [a-bA-B-0-9]* ```
+Defines a inline macro, that can accept an parameter.
 
 ## OPCODE
